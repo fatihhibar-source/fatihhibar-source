@@ -1,4 +1,4 @@
-Hello, my name is Fatih Hibar Rasendriya, but you can call me Fatih.
+Hello, my name is Fatih Hibar Rasendriya, but you can call me Fatih.👋👋👋
 
 PROFESSIONAL PROFILE
 
@@ -10,14 +10,6 @@ PERSONAL & PROFESSIONAL INTERESTS
 - Collaboration Interests: Engineering projects, software development, robotics, and technology innovation.
 - Professional Goals: Continuously improving technical competencies, problem-solving abilities, and practical engineering skills.
 - Areas of Interest: Programming, electronic circuits, embedded systems, and automation technology.
-- Contact Information: [Your Professional Email]
+- Contact Information: fatihhibar@gmail.com
 - Languages: Indonesian and English.
 - Personal Strengths: Adaptability, teamwork, critical thinking, and a strong willingness to learn.
-
-  There is my link profil Intagram and Linked.
-  https://www.instagram.com/fatiihhbrr?hvrq=YWo2NzBnYWMzdDRu
-  
-  https://www.linkedin.com/in/fatih-hibar-rasendriya-a60555388?utm_source=share_via&utm_content=profile&utm_medium=member_android
-  
-
-  
